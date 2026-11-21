@@ -110,5 +110,7 @@ tombolFilter.forEach((tombol) => {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
+  if (produkGrid && produkStatus) {
     renderProduk("Semua");
+  }
 });
