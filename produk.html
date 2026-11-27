@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Produk Teh Saha - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
 
   <body>
@@ -36,7 +36,9 @@
         <div class="section-header">
           <p class="eyebrow">Katalog</p>
           <h2 id="produk-title">Produk Unggulan Teh Saha</h2>
-          <p id="produk-status" class="produk-status">Produk belum dimuat.</p>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="produk-ringkasan">Menunggu data produk.</p>
+          <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
         
         <div class="filter-bar" aria-label="Filter kategori produk">
@@ -47,7 +49,7 @@
           <button type="button" class="filter-button" data-filter="Kopi">Kopi</button> 
         </div>
         
-        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+        <div id="produk-dinamis" class="product-grid js-product-grid" aria-live="polite"></div>
       </section>
 
       <section aria-labelledby="kategori-title">
@@ -179,6 +181,7 @@
             </tr>
           </tbody>
         </table>
+        </div>
       </section>
       
     </main>

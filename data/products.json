@@ -1,0 +1,38 @@
+[
+  {
+    "id": "java-tea-script",
+    "name": "Java Tea Script",
+    "category": "Teh Spesial",
+    "price": 10000,
+    "stock": 15,
+    "featured": true,
+    "description": "Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni."
+  },
+  {
+    "id": "error-404-tea",
+    "name": "Error 404 Tea (Sugar Not Found)",
+    "category": "Teh Segar",
+    "price": 5000,
+    "stock": 20,
+    "featured": true,
+    "description": "Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan."
+  },
+  {
+    "id": "localhost-tea",
+    "name": "Localhost Tea",
+    "category": "Teh Reguler",
+    "price": 7500,
+    "stock": 25,
+    "featured": false,
+    "description": "Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan."
+  },
+  {
+    "id": "python-peach-tea",
+    "name": "Python Peach Tea",
+    "category": "Teh Spesial",
+    "price": 8000,
+    "stock": 4,
+    "featured": true,
+    "description": "Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang."
+  }
+]

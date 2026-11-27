@@ -829,3 +829,39 @@ input[type="checkbox"] {
 .button-danger:hover {
   background: #b91c1c;
 }
+
+.catalog-status {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  margin-block: var(--space-2);
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-muted);
+}
+
+.catalog-status.loading {
+  color: #fde047;
+  background: rgb(250 204 21 / 12%);
+  border-color: #facc15;
+}
+
+.catalog-status.success {
+  color: #4ade80;
+  background: rgb(74 222 128 / 12%);
+  border-color: #4ade80;
+}
+
+.catalog-status.error {
+  color: #f87171;
+  background: rgb(248 113 113 / 12%);
+  border-color: #f87171;
+}
+
+#produk-ringkasan {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  margin-block: 0.25rem;
+}
