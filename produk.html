@@ -1,20 +1,27 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-bs-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Produk Teh Saha - Website UMKM</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <script type="module" src="js/catalog-api.js"></script>
   </head>
 
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    
+
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
         <label for="menu-toggle" class="hamburger">☰</label>
         <ul>
           <li><a href="index.html">Beranda</a></li>
@@ -26,123 +33,230 @@
       </nav>
     </header>
 
-    <main id="konten" class="page">
-      <section class="intro-produk">
-        <h1>Produk Teh Saha</h1>
-        <p>Pilih racikan es teh segar kami untuk menemani waktu belajar, bekerja, dan berdiskusi.</p>
+    <main id="konten" class="page container py-5">
+      <section class="intro-produk row align-items-center g-4 mx-0 mb-5">
+        <div class="col-md-8">
+          <p class="eyebrow mb-1">Produk UMKM</p>
+          <h1>Produk Teh Saha</h1>
+          <p>Pilih racikan es teh segar kami untuk menemani waktu belajar, bekerja, dan berdiskusi.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 rounded-4 border border-success bg-dark">
+            <strong class="d-block mb-1"><i class="bi bi-cup-straw me-1"></i> Racikan Segar</strong>
+            <p class="mb-0 small text-light">Tersedia pilihan gula aren, lemon zero sugar, hingga peach tea.</p>
+          </div>
+        </div>
       </section>
 
-      <section class="product-section" aria-labelledby="produk-title">
-        <div class="section-header">
-          <p class="eyebrow">Katalog</p>
+      <section class="product-section mb-5" aria-labelledby="produk-title">
+        <div class="section-header mb-3">
+          <p class="eyebrow mb-1">Katalog</p>
           <h2 id="produk-title">Produk Unggulan Teh Saha</h2>
           <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
           <p id="produk-ringkasan">Menunggu data produk.</p>
           <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
-        
+
         <div class="filter-bar" aria-label="Filter kategori produk">
           <button type="button" class="filter-button is-active" data-filter="Semua">Semua</button>
           <button type="button" class="filter-button" data-filter="Teh Spesial">Teh Spesial</button>
           <button type="button" class="filter-button" data-filter="Teh Reguler">Teh Reguler</button>
           <button type="button" class="filter-button" data-filter="Teh Segar">Teh Segar</button>
-          <button type="button" class="filter-button" data-filter="Kopi">Kopi</button> 
+          <button type="button" class="filter-button" data-filter="Kopi">Kopi</button>
         </div>
-        
-        <div id="produk-dinamis" class="product-grid js-product-grid" aria-live="polite"></div>
+
+        <div id="produk-dinamis" class="js-product-grid row g-4" aria-live="polite"></div>
       </section>
 
-      <section aria-labelledby="kategori-title">
+      <section class="mb-5" aria-labelledby="kategori-title">
         <h2 id="kategori-title">Kategori Produk</h2>
-        <ul>
+        <ul class="mb-0">
           <li>Paket mahasiswa (Hemat)</li>
           <li>Paket nugas harian</li>
           <li>Paket tester untuk pelanggan baru</li>
         </ul>
       </section>
 
-      <section aria-labelledby="katalog-visual-title">
-        <h2 id="katalog-visual-title">Katalog Visual Produk</h2>
-        
-        <figure class="product-figure">
-          <img src="assets/images/java-tea-script.jpg" width="640" height="360" loading="lazy" alt="Es teh melati dengan paduan susu evaporasi dan sirup gula aren" />
-          <figcaption>
-            <strong>Java Tea Script</strong><br>
-            Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni. (Rp10.000)
-          </figcaption>
-        </figure>
+      <section class="mb-5" aria-labelledby="katalog-visual-title">
+        <h2 id="katalog-visual-title" class="mb-3">Katalog Visual Produk</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <figure class="product-figure card h-100 bg-dark border-success p-2 mb-0">
+              <img
+                src="assets/images/java-tea-script.jpg"
+                class="card-img-top"
+                width="640"
+                height="360"
+                loading="lazy"
+                alt="Es teh melati dengan paduan susu evaporasi dan sirup gula aren"
+              />
+              <figcaption class="card-body px-1 pb-1">
+                <strong>Java Tea Script</strong><br />
+                Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni. (Rp10.000)
+              </figcaption>
+            </figure>
+          </div>
 
-        <figure class="product-figure">
-          <img src="assets/images/error-404-tea.jpg" width="640" height="360" loading="lazy" alt="Es teh lemon segar tanpa gula dalam gelas saji" />
-          <figcaption>
-            <strong>Error 404 Tea (Sugar Not Found)</strong><br>
-            Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan. (Rp5.000)
-          </figcaption>
-        </figure>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="product-figure card h-100 bg-dark border-success p-2 mb-0">
+              <img
+                src="assets/images/error-404-tea.jpg"
+                class="card-img-top"
+                width="640"
+                height="360"
+                loading="lazy"
+                alt="Es teh lemon segar tanpa gula dalam gelas saji"
+              />
+              <figcaption class="card-body px-1 pb-1">
+                <strong>Error 404 Tea (Sugar Not Found)</strong><br />
+                Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan. (Rp5.000)
+              </figcaption>
+            </figure>
+          </div>
 
-        <figure class="product-figure">
-          <img src="assets/images/localhost-tea.jpg" width="640" height="360" loading="lazy" alt="Es teh manis original andalan mahasiswa" />
-          <figcaption>
-            <strong>Localhost Tea</strong><br>
-            Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan. (Rp7.500)
-          </figcaption>
-        </figure>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="product-figure card h-100 bg-dark border-success p-2 mb-0">
+              <img
+                src="assets/images/localhost-tea.jpg"
+                class="card-img-top"
+                width="640"
+                height="360"
+                loading="lazy"
+                alt="Es teh manis original andalan mahasiswa"
+              />
+              <figcaption class="card-body px-1 pb-1">
+                <strong>Localhost Tea</strong><br />
+                Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan. (Rp7.500)
+              </figcaption>
+            </figure>
+          </div>
 
-        <figure class="product-figure">
-          <img src="assets/images/python-peach.jpg" width="640" height="360" loading="lazy" alt="Segelas es teh rasa persik (peach) segar dengan es batu" />
-          <figcaption>
-            <strong>Python Peach Tea</strong><br>
-            Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang. (Rp8.000)
-          </figcaption>
-        </figure>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="product-figure card h-100 bg-dark border-success p-2 mb-0">
+              <img
+                src="assets/images/python-peach.jpg"
+                class="card-img-top"
+                width="640"
+                height="360"
+                loading="lazy"
+                alt="Segelas es teh rasa persik (peach) segar dengan es batu"
+              />
+              <figcaption class="card-body px-1 pb-1">
+                <strong>Python Peach Tea</strong><br />
+                Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang. (Rp8.000)
+              </figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
-      <section aria-labelledby="produk-pilihan-title">
-        <h2 id="produk-pilihan-title">Produk Pilihan</h2>
-        <div class="product-grid">
-          <article class="product-card">
-            <span class="product-badge">Terlaris</span>
-            <h3>Java Tea Script</h3>
-            <p>Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni.</p>
-            <p class="price">Rp10.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
+      <section class="mb-5" aria-labelledby="produk-pilihan-title">
+        <h2 id="produk-pilihan-title" class="mb-3">Produk Pilihan</h2>
+        <div class="row g-4">
+          <article class="col-md-6 col-lg-3">
+            <div class="card product-card h-100 shadow-sm my-0">
+              <div class="card-body d-flex flex-column gap-2 p-1">
+                <span class="badge product-badge align-self-start">Terlaris</span>
+                <h3 class="h5 card-title mb-0">Java Tea Script</h3>
+                <p class="card-text">Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni.</p>
+                <p class="price mb-2">Rp10.000</p>
+                <div class="card-actions mt-auto">
+                  <a class="btn btn-primary button" href="kontak.html">Tanya produk</a>
+                  <a class="btn btn-outline-light btn-sm rounded-pill" href="#harga-title">Lihat tabel harga</a>
+                </div>
+              </div>
             </div>
           </article>
 
-          <article class="product-card">
-            <span class="product-badge">Segar</span>
-            <h3>Error 404 Tea (Sugar Not Found)</h3>
-            <p>Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan.</p>
-            <p class="price">Rp5.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
+          <article class="col-md-6 col-lg-3">
+            <div class="card product-card h-100 shadow-sm my-0">
+              <div class="card-body d-flex flex-column gap-2 p-1">
+                <span class="badge product-badge align-self-start">Segar</span>
+                <h3 class="h5 card-title mb-0">Error 404 Tea (Sugar Not Found)</h3>
+                <p class="card-text">Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan.</p>
+                <p class="price mb-2">Rp5.000</p>
+                <div class="card-actions mt-auto">
+                  <a class="btn btn-primary button" href="kontak.html">Tanya produk</a>
+                  <a class="btn btn-outline-light btn-sm rounded-pill" href="#harga-title">Lihat tabel harga</a>
+                </div>
+              </div>
             </div>
           </article>
 
-          <article class="product-card">
-            <span class="product-badge">Hemat</span>
-            <h3>Localhost Tea</h3>
-            <p>Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan.</p>
-            <p class="price">Rp7.500</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
+          <article class="col-md-6 col-lg-3">
+            <div class="card product-card h-100 shadow-sm my-0">
+              <div class="card-body d-flex flex-column gap-2 p-1">
+                <span class="badge product-badge align-self-start">Hemat</span>
+                <h3 class="h5 card-title mb-0">Localhost Tea</h3>
+                <p class="card-text">Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan.</p>
+                <p class="price mb-2">Rp7.500</p>
+                <div class="card-actions mt-auto">
+                  <a class="btn btn-primary button" href="kontak.html">Tanya produk</a>
+                  <a class="btn btn-outline-light btn-sm rounded-pill" href="#harga-title">Lihat tabel harga</a>
+                </div>
+              </div>
             </div>
           </article>
 
-          <article class="product-card">
-            <span class="product-badge">Spesial</span>
-            <h3>Python Peach Tea</h3>
-            <p>Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang.</p>
-            <p class="price">Rp8.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
+          <article class="col-md-6 col-lg-3">
+            <div class="card product-card h-100 shadow-sm my-0">
+              <div class="card-body d-flex flex-column gap-2 p-1">
+                <span class="badge product-badge align-self-start">Spesial</span>
+                <h3 class="h5 card-title mb-0">Python Peach Tea</h3>
+                <p class="card-text">Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang.</p>
+                <p class="price mb-2">Rp8.000</p>
+                <div class="card-actions mt-auto">
+                  <a class="btn btn-primary button" href="kontak.html">Tanya produk</a>
+                  <a class="btn btn-outline-light btn-sm rounded-pill" href="#harga-title">Lihat tabel harga</a>
+                </div>
+              </div>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="my-5" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="mb-3">FAQ Produk</h2>
+        <div class="accordion" id="faqProduk">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-pesan"
+                aria-expanded="true"
+                aria-controls="faq-pesan"
+              >
+                Bagaimana cara memesan produk Teh Saha?
+              </button>
+            </h3>
+            <div id="faq-pesan" class="accordion-collapse collapse show" data-bs-parent="#faqProduk">
+              <div class="accordion-body">
+                Pesanan dapat dikirim melalui halaman kontak atau klik tombol <strong>Tanya produk</strong> pada kartu menu. Admin akan mengonfirmasi ketersediaan stok dan pengiriman.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-gula"
+                aria-expanded="false"
+                aria-controls="faq-gula"
+              >
+                Apakah tersedia varian tanpa gula untuk menemani nugas?
+              </button>
+            </h3>
+            <div id="faq-gula" class="accordion-collapse collapse" data-bs-parent="#faqProduk">
+              <div class="accordion-body">
+                Tersedia. Anda dapat memilih <strong>Error 404 Tea (Sugar Not Found)</strong> yang diracik tanpa gula tambahan (zero sugar).
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -158,38 +272,42 @@
                 <th scope="col">Harga</th>
               </tr>
             </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Java Tea Script</th>
-              <td>Reguler</td>
-              <td>Rp10.000</td>
-            </tr>
-            <tr>
-              <th scope="row">Error 404 Tea (Sugar Not Found)</th>
-              <td>Reguler</td>
-              <td>Rp5.000</td>
-            </tr>
-            <tr>
-              <th scope="row">Localhost Tea</th>
-              <td>Reguler</td>
-              <td>Rp7.500</td>
-            </tr>
-            <tr>
-              <th scope="row">Python Peach Tea</th>
-              <td>Reguler</td>
-              <td>Rp8.000</td>
-            </tr>
-          </tbody>
-        </table>
+            <tbody>
+              <tr>
+                <th scope="row">Java Tea Script</th>
+                <td>Reguler</td>
+                <td>Rp10.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Error 404 Tea (Sugar Not Found)</th>
+                <td>Reguler</td>
+                <td>Rp5.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Localhost Tea</th>
+                <td>Reguler</td>
+                <td>Rp7.500</td>
+              </tr>
+              <tr>
+                <th scope="row">Python Peach Tea</th>
+                <td>Reguler</td>
+                <td>Rp8.000</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
-      
     </main>
 
     <footer class="site-footer">
       <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
     </footer>
 
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <script type="module" src="js/catalog-api.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>

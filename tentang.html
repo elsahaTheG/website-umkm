@@ -10,11 +10,11 @@
 
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    
+
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
         <label for="menu-toggle" class="hamburger">☰</label>
         <ul>
           <li><a href="index.html">Beranda</a></li>
@@ -28,15 +28,28 @@
 
     <main id="konten" class="page">
       <section aria-labelledby="tentang-title">
-        <p class="eyebrow">Cerita Usaha</p>
-        <h1 id="tentang-title">Tentang Teh Saha</h1>
-        <p>Teh Saha adalah UMKM fiktif yang mengolah teh lokal untuk kebutuhan pembelajaran.</p>
-        <img src="assets/images/etalase-teh.jpg" width="640" height="360" loading="lazy" alt="Etalase Teh Saha berisi kemasan teh lokal" />
+        <div class="tentang-content">
+          <p class="eyebrow">Cerita Usaha</p>
+          <h1 id="tentang-title">Tentang Teh Saha</h1>
+          <p>
+            Teh Saha adalah UMKM fiktif yang mengolah teh lokal untuk kebutuhan
+            pembelajaran.
+          </p>
+        </div>
+        <div class="tentang-media">
+          <img
+            src="assets/images/etalase-teh.jpg"
+            width="640"
+            height="360"
+            loading="lazy"
+            alt="Etalase Teh Saha berisi kemasan teh lokal"
+          />
+        </div>
       </section>
-      
+
       <section aria-labelledby="nilai-title">
         <h2 id="nilai-title">Nilai yang Kami Bawa</h2>
-        <ul>
+        <ul class="nilai-list">
           <li>Bahan lokal dari petani sekitar.</li>
           <li>Proses sederhana dan transparan.</li>
           <li>Pelayanan ramah untuk pelanggan harian.</li>
@@ -47,7 +60,7 @@
     <footer class="site-footer">
       <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
     </footer>
-    
+
     <script src="js/script.js"></script>
   </body>
 </html>

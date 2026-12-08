@@ -35,15 +35,19 @@ function formatRupiah(angka) {
 }
 
 function createEmptyState() {
-  const emptyBox = document.createElement("div");
-  emptyBox.className = "empty-state";
-  emptyBox.innerHTML = `<p>Belum ada produk pada kategori <strong>${activeCategory}</strong>.</p>`;
-  return emptyBox;
+  const colWrapper = document.createElement("div");
+  colWrapper.className = "col-12";
+  colWrapper.innerHTML = `
+    <div class="empty-state">
+      <p class="mb-0">Belum ada produk pada kategori <strong>${activeCategory}</strong>.</p>
+    </div>
+  `;
+  return colWrapper;
 }
 
 function createProductCard(product) {
-  const article = document.createElement("article");
-  article.className = "product-card js-product-card";
+  const col = document.createElement("article");
+  col.className = "col-md-6 col-lg-4";
 
   let badgeClass = "success";
   let stockText = `Stok: ${product.stock}`;
@@ -56,19 +60,23 @@ function createProductCard(product) {
     stockText = `Sisa ${product.stock}`;
   }
 
-  article.innerHTML = `
-    <span class="product-badge ${badgeClass}">${product.category}</span>
-    <h3>${product.name}</h3>
-    <p>${product.description}</p>
-    <p class="price">${formatRupiah(product.price)}</p>
-    <span class="stock-badge ${badgeClass}">${stockText}</span>
-    <div class="card-actions" style="margin-top: 1rem;">
-      <a class="button" href="kontak.html">Tanya produk</a>
-      <a href="#harga-title">Lihat tabel harga</a>
+  col.innerHTML = `
+    <div class="card product-card js-product-card h-100 shadow-sm my-0">
+      <div class="card-body d-flex flex-column gap-2 p-1">
+        <span class="badge product-badge ${badgeClass} align-self-start">${product.category}</span>
+        <h3 class="h5 card-title mb-0">${product.name}</h3>
+        <p class="card-text">${product.description}</p>
+        <p class="price mb-1">${formatRupiah(product.price)}</p>
+        <span class="stock-badge ${badgeClass} align-self-start">${stockText}</span>
+        <div class="card-actions mt-auto pt-2">
+          <a class="btn btn-primary button" href="kontak.html">Tanya produk</a>
+          <a class="btn btn-outline-light btn-sm rounded-pill" href="#harga-title">Lihat tabel harga</a>
+        </div>
+      </div>
     </div>
   `;
 
-  return article;
+  return col;
 }
 
 function renderFeaturedSummary(items) {
