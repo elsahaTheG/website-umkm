@@ -6,6 +6,8 @@
     "price": 10000,
     "stock": 15,
     "featured": true,
+    "image": "assets/images/java-tea-script.jpg",
+    "imageAlt": "Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni",
     "description": "Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni."
   },
   {
@@ -15,6 +17,8 @@
     "price": 5000,
     "stock": 20,
     "featured": true,
+    "image": "assets/images/error-404-tea.jpg",
+    "imageAlt": "Es teh lemon segar tanpa gula dalam gelas saji",
     "description": "Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan."
   },
   {
@@ -24,6 +28,8 @@
     "price": 7500,
     "stock": 25,
     "featured": false,
+    "image": "assets/images/localhost-tea.jpg",
+    "imageAlt": "Es teh manis original andalan mahasiswa",
     "description": "Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan."
   },
   {
@@ -33,6 +39,8 @@
     "price": 8000,
     "stock": 4,
     "featured": true,
+    "image": "assets/images/python-peach.jpg",
+    "imageAlt": "Segelas es teh rasa persik segar dengan es batu",
     "description": "Es teh rasa persik yang menyegarkan untuk menemani sesi koding panjang."
   }
 ]

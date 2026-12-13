@@ -3,19 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Galeri foto produk, proses peracikan teh, dan audio penanda kedai UMKM Teh Saha."
+    />
     <title>Galeri Teh Saha - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
   </head>
 
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    
+
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
-        <label for="menu-toggle" class="hamburger">☰</label>
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu navigasi"
+        />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
         <ul>
           <li><a href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
@@ -28,34 +36,56 @@
 
     <main id="konten" class="page">
       <h1>Galeri Teh Saha</h1>
-      
+
       <section aria-labelledby="media-title">
-        <h2 id="media-title">Media Usaha</h2>
+        <h2 id="media-title">Kegiatan &amp; Etalase Kedai</h2>
         <div class="gallery-grid">
           <figure class="media-card">
             <img src="assets/images/etalase-teh.jpg" width="640" height="360" loading="lazy" alt="Etalase Teh Saha berisi pilihan es teh segar" />
-            <figcaption>Etalase produk membantu pelanggan mengenali pilihan teh kami.</figcaption>
+            <figcaption>Etalase produk membantu pelanggan mengenali pilihan teh kami secara langsung.</figcaption>
           </figure>
           <figure class="media-card">
             <img src="assets/images/proses-seduh.jpg" width="640" height="360" loading="lazy" alt="Proses meracik es teh dan menuangkan susu evaporasi" />
-            <figcaption>Proses racikan teh yang bersih menjadi bagian dari cerita produk.</figcaption>
+            <figcaption>Proses racikan teh yang bersih dan segar menjadi bagian dari cerita produk Teh Saha.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="galeri-produk-title">
+        <h2 id="galeri-produk-title">Dokumentasi Varian Produk</h2>
+        <div class="gallery-grid">
+          <figure class="media-card">
+            <img src="assets/images/java-tea-script.jpg" width="640" height="640" loading="lazy" alt="Es teh melati dengan paduan susu evaporasi dan sirup gula aren" />
+            <figcaption><strong>Java Tea Script</strong> — Es teh melati khas Jawa dengan susu evaporasi dan gula aren.</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="assets/images/error-404-tea.jpg" width="640" height="640" loading="lazy" alt="Es teh lemon segar tanpa gula dalam gelas saji" />
+            <figcaption><strong>Error 404 Tea (Sugar Not Found)</strong> — Es teh lemon zero sugar yang menyegarkan.</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="assets/images/localhost-tea.jpg" width="640" height="640" loading="lazy" alt="Es teh manis original andalan mahasiswa" />
+            <figcaption><strong>Localhost Tea</strong> — Es teh manis original favorit harian mahasiswa.</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="assets/images/python-peach.jpg" width="640" height="640" loading="lazy" alt="Segelas es teh rasa persik segar dengan es batu" />
+            <figcaption><strong>Python Peach Tea</strong> — Es teh rasa persik segar untuk teman sesi koding panjang.</figcaption>
           </figure>
         </div>
       </section>
 
       <section aria-labelledby="audio-title">
         <h2 id="audio-title">Nada Penanda Kedai</h2>
-        <p id="audio-note">Nada uji singkat memastikan elemen audio dan kontrol browser dapat diperiksa.</p>
+        <p id="audio-note">Nada penanda singkat khas kedai Teh Saha untuk pengalaman audio di halaman galeri.</p>
         <audio controls aria-describedby="audio-note" src="assets/audio/nada-kedai.mp3">
           Browser Anda tidak mendukung pemutar audio.
         </audio>
       </section>
-
     </main>
+
     <footer class="site-footer">
-      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
+      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy untuk simulasi frontend.</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>

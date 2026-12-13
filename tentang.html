@@ -3,9 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kenali cerita usaha, nilai lokal, dan layanan Teh Saha di Bantarbolang, Pemalang untuk mahasiswa dan pekerja harian."
+    />
     <title>Tentang Teh Saha - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
   </head>
 
   <body>
@@ -14,8 +17,13 @@
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-        <label for="menu-toggle" class="hamburger">☰</label>
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu navigasi"
+        />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
         <ul>
           <li><a href="index.html">Beranda</a></li>
           <li><a aria-current="page" href="tentang.html">Tentang Kami</a></li>
@@ -32,8 +40,11 @@
           <p class="eyebrow">Cerita Usaha</p>
           <h1 id="tentang-title">Tentang Teh Saha</h1>
           <p>
-            Teh Saha adalah UMKM fiktif yang mengolah teh lokal untuk kebutuhan
-            pembelajaran.
+            Teh Saha lahir di Bantarbolang, Pemalang sebagai kedai minuman es teh
+            lokal dengan sentuhan nama menu bertema teknologi dan pemrograman.
+            Kami meracik daun teh pilihan menjadi minuman segar berharga
+            terjangkau bagi mahasiswa, pelajar, dan pekerja harian yang butuh
+            teman fokus saat belajar, koding, maupun berdiskusi.
           </p>
         </div>
         <div class="tentang-media">
@@ -42,7 +53,7 @@
             width="640"
             height="360"
             loading="lazy"
-            alt="Etalase Teh Saha berisi kemasan teh lokal"
+            alt="Etalase Teh Saha berisi kemasan dan racikan teh lokal"
           />
         </div>
       </section>
@@ -50,17 +61,43 @@
       <section aria-labelledby="nilai-title">
         <h2 id="nilai-title">Nilai yang Kami Bawa</h2>
         <ul class="nilai-list">
-          <li>Bahan lokal dari petani sekitar.</li>
-          <li>Proses sederhana dan transparan.</li>
-          <li>Pelayanan ramah untuk pelanggan harian.</li>
+          <li>
+            <strong>Bahan Lokal Terpilih</strong><br />
+            Menggunakan daun teh melati Jawa, gula aren murni, dan buah segar
+            dari pemasok sekitar Pemalang.
+          </li>
+          <li>
+            <strong>Proses Bersih &amp; Transparan</strong><br />
+            Setiap gelas diracik langsung saat dipesan dengan takaran gula yang
+            jelas, termasuk pilihan tanpa gula.
+          </li>
+          <li>
+            <strong>Ramah Kantong Mahasiswa</strong><br />
+            Harga mulai Rp5.000 dengan paket hemat untuk kebutuhan nugas harian
+            maupun acara komunitas.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="layanan-title" class="contact-section">
+        <h2 id="layanan-title">Target Pengguna &amp; Layanan</h2>
+        <p>
+          Website ini membantu pelanggan melihat daftar varian teh, mengecek
+          ketersediaan stok dan harga, serta melakukan simulasi pertanyaan atau
+          pemesanan paket sebelum berkunjung ke kedai.
+        </p>
+        <ul>
+          <li><strong>Jam Operasional:</strong> Setiap hari, 09.00 – 21.00 WIB</li>
+          <li><strong>Lokasi Kedai:</strong> Bantarbolang, Kabupaten Pemalang</li>
+          <li><strong>Layanan:</strong> Beli di tempat, paket nugas, dan pemesanan acara kecil</li>
         </ul>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
+      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy untuk simulasi frontend.</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>

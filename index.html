@@ -3,19 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Teh Saha adalah UMKM minuman es teh lokal khas Pemalang dengan menu kreatif untuk teman belajar, bekerja, dan berdiskusi."
+    />
     <title>Teh Saha - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
   </head>
-  
+
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
 
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
-        <label for="menu-toggle" class="hamburger">☰</label>
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu navigasi"
+        />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
         <ul>
           <li><a aria-current="page" href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
@@ -32,10 +40,19 @@
           <p class="eyebrow">UMKM Pemalang</p>
           <h1 id="hero-title">Teh Saha</h1>
           <p>Teh lokal pilihan untuk teman belajar, bekerja, dan berdiskusi.</p>
-          <button id="promoButton" type="button">Lihat promo hari ini</button>
+          <div class="hero-actions">
+            <button id="promoButton" type="button">Lihat promo hari ini</button>
+            <a class="button button-secondary" href="produk.html">Jelajahi Katalog</a>
+          </div>
+          <p id="promo-status" class="promo-status" aria-live="polite"></p>
         </div>
-        <!-- Baris 30 -->
-<img class="hero-image" src="assets/images/etalase-teh.jpg" width="640" height="360" alt="Etalase Teh Saha" />
+        <img
+          class="hero-image"
+          src="assets/images/etalase-teh.jpg"
+          width="640"
+          height="360"
+          alt="Etalase Teh Saha menampilkan pilihan racikan es teh segar"
+        />
       </section>
 
       <section aria-labelledby="produk-title">
@@ -43,17 +60,17 @@
         <div class="product-list">
           <article class="product-card">
             <h3>Java Tea Script</h3>
-            <p>➥ Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni.</p>
+            <p>Es teh melati khas Jawa dengan paduan susu evaporasi dan sirup gula aren murni.</p>
             <p class="price">Rp10.000</p>
           </article>
           <article class="product-card">
             <h3>Error 404 Tea (Sugar Not Found)</h3>
-            <p>➥ Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan.</p>
+            <p>Es teh lemon segar tanpa gula (zero sugar) yang melegakan tenggorokan.</p>
             <p class="price">Rp5.000</p>
           </article>
           <article class="product-card">
             <h3>Localhost Tea</h3>
-            <p>➥ Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan.</p>
+            <p>Es teh manis original andalan mahasiswa, pilihan basic yang selalu menyegarkan.</p>
             <p class="price">Rp7.500</p>
           </article>
         </div>
@@ -71,9 +88,9 @@
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
+      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy untuk simulasi frontend.</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>

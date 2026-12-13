@@ -1,16 +1,17 @@
+/* semua - variabel tema - simpan warna, spasi, radius, dan bayangan global */
 :root {
-  --color-primary: #008f39;
+  --color-primary: #007d32;
   --color-primary-strong: #1a4a2b;
   --color-text: #ffffff;
   --color-text-inverted: #302f2f;
-  --color-muted: #a3a3a3;
+  --color-muted: #b3b3b3;
   --color-surface: #2b2b2b;
   --color-surface-soft: #202020;
   --color-border: #1a4a2b;
-  --color-focus: #2563eb;
+  --color-focus: #60a5fa;
   --color-surface-white: #ffffff;
 
-  --color-primary-hover: #00702c;
+  --color-primary-hover: #006628;
   --color-surface-muted: #1f3324;
   --color-accent: #f59e0b;
 
@@ -29,16 +30,19 @@
   --shadow-card: 0 0.5rem 1.5rem rgb(0 0 0 / 0.2);
 }
 
+/* semua - box-sizing - padding & border masuk hitungan lebar agar tidak melebar */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
+/* semua - tema gelap - beri tahu browser web memakai dark mode */
 html {
   color-scheme: dark;
 }
 
+/* semua - dasar halaman - reset margin, warna dasar, font, dan tinggi baris */
 body {
   margin: 0;
   color: var(--color-text);
@@ -48,6 +52,7 @@ body {
   line-height: 1.6;
 }
 
+/* semua - gambar - buat responsif max 100% dan sudut melengkung */
 img {
   max-width: 100%;
   height: auto;
@@ -55,19 +60,23 @@ img {
   border-radius: 8px;
 }
 
+/* nav / semua - link default - warna teks link saat tidak diapakan */
 a {
   color: var(--color-text);
 }
 
+/* nav / semua - hover link - warna teks berubah hijau saat mouse diarahkan */
 a:hover {
   color: var(--color-primary);
 }
 
+/* semua - fokus keyboard - garis tepi biru saat pindah elemen pakai tombol Tab */
 :focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 3px;
 }
 
+/* nav - skip link - link lompat ke konten disembunyikan di atas layar */
 .skip-link {
   position: absolute;
   top: -5rem;
@@ -77,10 +86,12 @@ a:hover {
   background: var(--color-text);
 }
 
+/* nav - skip link fokus - muncul ke layar saat difokuskan pakai keyboard */
 .skip-link:focus {
   top: var(--space-3);
 }
 
+/* nav & footer - latar bar - warna hijau tua dan padding atas/bawah */
 .site-header,
 .site-footer {
   padding: var(--space-3) var(--space-4);
@@ -88,12 +99,14 @@ a:hover {
   border-bottom: 1px solid var(--color-primary-strong);
 }
 
+/* nav - header sticky - navbar menempel di atas layar saat halaman di-scroll */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
 }
 
+/* footer - tata letak - teks rata tengah dengan jarak atas dari konten */
 .site-footer {
   margin-top: var(--space-5);
   color: var(--color-text);
@@ -102,16 +115,19 @@ a:hover {
   border-bottom: 0;
 }
 
+/* semua - container - batasi lebar konten max 60rem dan posisikan di tengah */
 .nav,
 .page {
   width: min(100% - 2rem, 60rem);
   margin-inline: auto;
 }
 
+/* semua - area konten - beri jarak atas dan bawah isi utama */
 .page {
   padding-block: var(--space-5);
 }
 
+/* nav - logo merek - gaya tulisan "Teh Saha" tebal tanpa garis bawah */
 .brand {
   display: inline-block;
   margin-bottom: var(--space-2);
@@ -120,17 +136,20 @@ a:hover {
   text-decoration: none;
 }
 
+/* nav - daftar menu - hapus titik bulat (bullet) dan margin bawaan */
 .nav ul {
   padding: 0;
   margin: 0;
   list-style: none;
 }
 
+/* nav - item menu - sejajarkan item menu ke samping (gaya dasar) */
 .nav li {
   display: inline-block;
   margin: 0 var(--space-2) var(--space-1) 0;
 }
 
+/* nav - halaman aktif - beri teks tebal & garis putih di bawah menu aktif */
 .nav a[aria-current="page"] {
   padding: var(--space-1) var(--space-2);
   color: var(--color-text);
@@ -141,19 +160,23 @@ a:hover {
   border-radius: 0;
 }
 
+/* semua - judul - rapatkan jarak baris dan seimbangkan potongan baris */
 h1, h2, h3 {
   line-height: 1.2;
   text-wrap: balance;
 }
 
+/* semua - ukuran h1 - ukuran judul responsif otomatis pakai clamp */
 h1 {
   font-size: clamp(2rem, 6vw, 3rem);
 }
 
+/* semua - lebar teks - batasi paragraf & list max 68 karakter biar nyaman dibaca */
 p, li {
   max-width: 68ch;
 }
 
+/* beranda 1 - kotak hero - latar hijau tua dan sudut melengkung */
 .hero {
   padding: var(--space-5);
   color: var(--color-text);
@@ -161,6 +184,7 @@ p, li {
   border-radius: var(--radius-md);
 }
 
+/* semua - label kecil atas judul - huruf kapital tebal berjarak (misal UMKM PEMALANG) */
 .eyebrow {
   color: var(--color-text);
   font-weight: 800;
@@ -168,15 +192,18 @@ p, li {
   text-transform: uppercase;
 }
 
+/* beranda 1 - label hero - warna teks "UMKM PEMALANG" putih */
 .hero .eyebrow {
   color: var(--color-text);
 }
 
+/* beranda 2 & produk 2 - teks harga - warna putih cetak tebal */
 .price {
   color: var(--color-text);
   font-weight: 800;
 }
 
+/* semua - tombol default - warna hijau, bentuk pil, kursor jari saat diarahkan */
 .button,
 button {
   display: inline-block;
@@ -191,28 +218,46 @@ button {
   border-radius: var(--radius-pill);
 }
 
+/* semua - hover tombol - latar berubah hijau gelap saat mouse diarahkan */
 .button:hover,
 button:hover {
   color: var(--color-text);
   background: var(--color-primary-hover);
 }
 
-.hero button {
+/* beranda 1 - tombol promo - gaya tombol utama "Lihat promo hari ini" */
+.hero button,
+.hero .button {
   color: var(--color-text);
   background: var(--color-primary);
-  padding: var(--space-md) calc(var(--space-md) * 1.5);
+  padding: var(--space-2) var(--space-4);
   border-radius: var(--radius-pill);
 }
 
-.hero button:hover {
+/* beranda 1 - hover tombol promo - warna jadi hijau gelap saat mouse diarahkan */
+.hero button:hover,
+.hero .button:hover {
   color: var(--color-text);
   background: var(--color-primary-hover);
 }
 
+/* beranda 1 - tombol katalog - gaya tombol "Jelajahi Katalog" latar gelap border hijau */
+.hero .button-secondary {
+  background: var(--color-surface);
+  border: 1px solid var(--color-primary);
+}
+
+/* beranda 1 - hover tombol katalog - latar berubah hijau redup saat mouse diarahkan */
+.hero .button-secondary:hover {
+  background: var(--color-surface-muted);
+}
+
+/* produk - daftar produk - padding kiri list produk */
 .products {
   padding-left: 1.2rem;
 }
 
+/* beranda 2 & produk 2 - kotak section produk - latar hitam abu dengan garis hijau di kiri */
 section[aria-labelledby="produk-title"] {
   color: var(--color-text);
   background: #1a1a1a;
@@ -222,6 +267,7 @@ section[aria-labelledby="produk-title"] {
   margin-bottom: 24px;
 }
 
+/* beranda 3 & tentang 3 - kotak kontak/layanan - latar hijau tua dengan garis kiri */
 .contact-section {
   color: var(--color-text);
   margin-top: 40px;
@@ -231,25 +277,30 @@ section[aria-labelledby="produk-title"] {
   border-radius: 8px;
 }
 
+/* beranda 3 & tentang 3 - daftar info - hapus bullet list WA, Email, Alamat */
 .contact-section ul {
   color: var(--color-text);
   list-style-type: none;
   padding-left: 0;
 }
 
+/* beranda 3 & tentang 3 - jarak item - spasi bawah tiap baris info */
 .contact-section li {
   margin-bottom: 12px;
 }
 
+/* beranda 3 - link kontak - garis bawah link WhatsApp & Email agar jelas bisa diklik */
 .contact-section a {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
+/* semua - jarak antar kotak - margin bawah antar section */
 section {
   margin-bottom: 32px;
 }
 
+/* beranda 2, galeri 1, galeri 2, produk 5, kontak 1, kontak 3 - gaya kartu, tabel, form - kotak hijau redup + bayangan */
 .product-card,
 .media-card,
 table,
@@ -258,31 +309,41 @@ form {
   padding: var(--space-md);
   background: var(--color-surface-muted);
   border: 1px solid var(--color-primary);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
 }
 
+/* galeri 1, galeri 2 - keterangan foto - jarak atas caption di bawah gambar */
+.media-card figcaption {
+  margin-top: var(--space-2);
+}
+
+/* galeri 1, galeri 2 - figure - hapus margin samping bawaan browser */
 figure {
   margin-inline: 0;
 }
 
+/* galeri 1, galeri 2, produk 5 - warna caption - teks keterangan foto & judul tabel putih */
 figcaption,
 caption {
   color: var(--color-text);
 }
 
+/* produk 5 - tabel harga - lebar penuh 100% dan garis sel menyatu */
 table {
   width: 100%;
   border-collapse: collapse;
   border-radius: 0;
 }
 
+/* produk 5 - judul tabel - rata kiri cetak tebal di atas tabel */
 caption {
   margin-bottom: var(--space-2);
   font-weight: 700;
   text-align: left;
 }
 
+/* produk 5 - sel tabel - padding, rata kiri, dan border tiap sel */
 th,
 td {
   padding: var(--space-2);
@@ -290,14 +351,17 @@ td {
   border: 1px solid var(--color-border);
 }
 
+/* produk 5 - header sel tabel - warna latar default th */
 th {
   background: var(--color-surface-soft);
 }
 
+/* kontak 1, kontak 3 - baris input - jarak bawah antar kolom isian form */
 .field {
   margin-bottom: var(--space-3);
 }
 
+/* kontak 1, kontak 3 - label form - tampil 1 baris penuh dan cetak tebal */
 .field label,
 legend {
   display: block;
@@ -305,6 +369,7 @@ legend {
   font-weight: 700;
 }
 
+/* kontak 1, kontak 3 - kotak input - lebar penuh 100%, tema gelap, border hijau */
 .field input,
 .field select,
 .field textarea {
@@ -317,11 +382,13 @@ legend {
   border-radius: var(--radius-sm);
 }
 
+/* kontak 1 - radio & checkbox - lebar tidak ikut 100% */
 input[type="radio"],
 input[type="checkbox"] {
   width: auto;
 }
 
+/* kontak 1 - grup pilihan - bingkai kotak Topik & Waktu Luang */
 fieldset {
   margin: 0 0 var(--space-3);
   padding: var(--space-3);
@@ -329,10 +396,12 @@ fieldset {
   border-radius: var(--radius-sm);
 }
 
+/* galeri 3 - pemutar audio - lebar maksimal 100% agar tidak keluar layar */
 audio {
   max-width: 100%;
 }
 
+/* kontak 2 - kotak preview - panel hasil simulasi form dengan baris baru terjaga (pre-wrap) */
 #preview-form {
   padding: var(--space-3);
   white-space: pre-wrap;
@@ -341,21 +410,25 @@ audio {
   border-radius: var(--radius-sm);
 }
 
+/* footer - teks hak cipta - tidak dibatasi 68ch dan rata tengah */
 .site-footer p {
   max-width: none;
   margin: 0 auto;
 }
 
+/* produk 5 - kepala tabel - warna hijau tua untuk baris judul kolom */
 thead th {
   background: var(--color-primary-strong);
   border: 1px solid #000000;
 }
 
+/* produk 5 - isi tabel - warna hitam abu untuk baris data harga */
 tbody th,
 tbody td {
   background: #1a1a1a;
 }
 
+/* tentang 1 - kotak cerita usaha - grid 1 kolom (HP) latar hijau tua */
 section[aria-labelledby="tentang-title"] {
   display: grid;
   grid-template-columns: 1fr;
@@ -366,18 +439,21 @@ section[aria-labelledby="tentang-title"] {
   border-radius: var(--radius-md);
 }
 
+/* tentang 1 - teks cerita - susun eyebrow, judul, paragraf vertikal */
 .tentang-content {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
 }
 
+/* tentang 1 - reset margin teks - jarak diatur lewat gap saja */
 .tentang-content .eyebrow,
 .tentang-content h1,
 .tentang-content p {
   margin: 0;
 }
 
+/* tentang 1 - foto etalase - potong rapi rasio 16:9 (object-fit: cover) */
 .tentang-media img {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -386,6 +462,7 @@ section[aria-labelledby="tentang-title"] {
   box-shadow: var(--shadow-card);
 }
 
+/* tentang 2 - kotak nilai usaha - latar hitam abu dengan garis hijau di kiri */
 section[aria-labelledby="nilai-title"] {
   background: #1a1a1a;
   padding: var(--space-4);
@@ -393,10 +470,12 @@ section[aria-labelledby="nilai-title"] {
   border-radius: var(--radius-md);
 }
 
+/* tentang 2 - judul nilai - hapus jarak atas judul */
 section[aria-labelledby="nilai-title"] h2 {
   margin-top: 0;
 }
 
+/* tentang 2 - grid 3 nilai - 1 kolom di HP tanpa bullet */
 .nilai-list {
   display: grid;
   grid-template-columns: 1fr;
@@ -406,6 +485,7 @@ section[aria-labelledby="nilai-title"] h2 {
   list-style: none;
 }
 
+/* tentang 2 - kartu tiap nilai - kotak abu gelap border hijau */
 .nilai-list li {
   max-width: none;
   padding: var(--space-3);
@@ -414,6 +494,7 @@ section[aria-labelledby="nilai-title"] h2 {
   border-radius: var(--radius-sm);
 }
 
+/* tentang 1, tentang 2 - responsif desktop - layar >= 768px: cerita 2 kolom, nilai 3 kolom */
 @media (min-width: 48rem) {
   section[aria-labelledby="tentang-title"] {
     grid-template-columns: 1.1fr 0.9fr;
@@ -425,6 +506,7 @@ section[aria-labelledby="nilai-title"] h2 {
   }
 }
 
+/* produk 1 - kotak intro atas - banner hijau tua "Produk Teh Saha" */
 .intro-produk {
   background: #1a4a2b;
   padding: 24px 32px;
@@ -432,14 +514,17 @@ section[aria-labelledby="nilai-title"] h2 {
   margin-bottom: 32px;
 }
 
+/* produk 1 - judul intro - hapus margin atas */
 .intro-produk h1 {
   margin-top: 0;
 }
 
+/* produk 1 - deskripsi intro - hapus margin bawah */
 .intro-produk p {
   margin-bottom: 0;
 }
 
+/* produk 3 - kotak paket hemat - latar hitam abu dengan garis hijau di kiri */
 section[aria-labelledby="kategori-title"] {
   background: #1a1a1a;
   padding: 24px;
@@ -447,6 +532,7 @@ section[aria-labelledby="kategori-title"] {
   border-radius: 12px;
 }
 
+/* produk - kotak katalog visual - latar hijau tua dengan garis kiri */
 section[aria-labelledby="katalog-visual-title"] {
   background: #1a4a2b;
   padding: 24px;
@@ -454,6 +540,7 @@ section[aria-labelledby="katalog-visual-title"] {
   border-radius: 12px;
 }
 
+/* produk 5 - kotak daftar harga - latar hitam abu dengan garis hijau di kiri */
 section[aria-labelledby="harga-title"] {
   background: #1a1a1a;
   padding: 24px;
@@ -462,12 +549,14 @@ section[aria-labelledby="harga-title"] {
   margin-bottom: 32px;
 }
 
+/* beranda 3 & kontak 1 - kotak kontak - latar hitam abu sudut melengkung */
 section[aria-labelledby="kontak-title"] {
   background: #1a1a1a;
   padding: 24px;
   border-radius: 12px;
 }
 
+/* kontak 2 - kotak preview data - latar hijau tua dengan garis kiri */
 section[aria-labelledby="preview-title"] {
   background: #1a4a2b;
   padding: 24px;
@@ -475,6 +564,7 @@ section[aria-labelledby="preview-title"] {
   border-radius: 12px;
 }
 
+/* kontak 3 - kotak info promo newsletter - latar hitam abu dengan garis kiri */
 section[aria-labelledby="newsletter-title"] {
   background: #1a1a1a;
   padding: 24px;
@@ -482,19 +572,23 @@ section[aria-labelledby="newsletter-title"] {
   border-radius: 12px;
 }
 
+/* nav - logo flexbox - hapus margin bawah saat navbar pakai flex */
 .brand {
   margin-bottom: 0;
 }
 
+/* nav - item flexbox - hapus margin karena jarak diatur gap */
 .nav li {
   margin: 0;
 }
 
+/* beranda 2 & produk 2 - kartu produk - susun isi dari atas ke bawah (flex column) */
 .product-card {
   display: flex;
   flex-direction: column;
 }
 
+/* produk 2 - badge kategori - label pil kecil di kiri atas kartu */
 .product-badge {
   align-self: flex-start;
   padding: 0.25rem var(--space-2);
@@ -505,6 +599,7 @@ section[aria-labelledby="newsletter-title"] {
   border-radius: 999px;
 }
 
+/* produk 2 - tombol aksi kartu - dorong tombol "Tanya produk" rata bawah (margin-top: auto) */
 .card-actions {
   display: flex;
   gap: var(--space-2);
@@ -513,11 +608,13 @@ section[aria-labelledby="newsletter-title"] {
   margin-top: auto;
 }
 
+/* beranda 1 - gambar hero - lebar penuh 100% dan sudut melengkung */
 .hero-image {
   width: 100%;
   border-radius: var(--radius-md);
 }
 
+/* beranda 1 - kolom teks hero - susun vertikal rata kiri */
 .hero-content {
   display: flex;
   flex-direction: column;
@@ -525,26 +622,31 @@ section[aria-labelledby="newsletter-title"] {
   gap: var(--space-3);
 }
 
+/* beranda 1 - reset margin teks hero - jarak pakai gap */
 .hero-content h1,
 .hero-content p {
   margin: 0;
 }
 
+/* beranda 3 & tentang 3 - baris info kontak - sejajar menyamping dan wrap otomatis */
 .contact-section ul {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-4);
 }
 
+/* beranda 3 & tentang 3 - reset margin item kontak - jarak pakai gap */
 .contact-section li {
   margin-bottom: 0;
 }
 
+/* beranda 2 - posisi kartu produk - jadikan patokan (relative) dan ruang bawah untuk harga */
 .product-list .product-card {
   position: relative;
   padding-bottom: calc(var(--space-5) + var(--space-3));
 }
 
+/* beranda 2 - kotak harga produk - tempel di pojok kanan bawah kartu (absolute) */
 .product-list .product-card .price {
   position: absolute;
   bottom: var(--space-md);
@@ -555,20 +657,67 @@ section[aria-labelledby="newsletter-title"] {
   border-radius: var(--radius-sm);
 }
 
+/* nav - tata letak flexbox - logo di kiri dan menu di kanan (space-between) */
 .nav {
+  position: relative;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
   gap: var(--space-3);
-  align-items: flex-start;
+  justify-content: space-between;
+  align-items: center;
 }
 
+/* nav - checkbox hamburger - sembunyikan kotak centang secara visual (buka menu tanpa JS) */
+.menu-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* nav - ikon hamburger HP - tombol garis tiga (☰) yang diklik di layar kecil */
+.hamburger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  font-size: 1.65rem;
+  cursor: pointer;
+  color: var(--color-text);
+  user-select: none;
+  line-height: 1;
+  border-radius: var(--radius-sm);
+}
+
+/* nav - fokus hamburger - garis biru di ikon ☰ saat diakses pakai keyboard */
+.menu-toggle:focus-visible + .hamburger {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* nav - menu HP default - daftar menu disembunyikan dulu di layar kecil */
 .nav ul {
-  display: flex;
+  display: none;
+  width: 100%;
   flex-direction: column;
   gap: var(--space-2);
   flex-wrap: wrap;
+  margin-top: var(--space-2);
 }
 
+/* nav - buka menu HP - tampilkan daftar menu saat checkbox hamburger dicentang (:checked) */
+.menu-toggle:checked ~ ul {
+  display: flex;
+}
+
+/* beranda 1 - grid hero - 1 kolom di HP (teks di atas, gambar di bawah) */
 .hero {
   display: grid;
   grid-template-columns: 1fr;
@@ -576,6 +725,27 @@ section[aria-labelledby="newsletter-title"] {
   align-items: center;
 }
 
+/* beranda 1 - baris tombol hero - sejajarkan tombol promo & tombol katalog */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+/* beranda 1 - teks promo JS - teks kuning hasil klik tombol promo dari script.js */
+.promo-status {
+  min-height: 1.4rem;
+  color: #fde68a;
+  font-weight: 700;
+}
+
+/* beranda 1 - sembunyi teks promo - sembunyikan saat teks masih kosong (:empty) */
+.promo-status:empty {
+  display: none;
+}
+
+/* beranda 2, galeri 1, galeri 2 - grid kartu - 1 kolom ke bawah di layar HP */
 .product-grid,
 .gallery-grid,
 .product-list {
@@ -584,144 +754,33 @@ section[aria-labelledby="newsletter-title"] {
   gap: var(--space-3);
 }
 
+/* produk 5 - scroll tabel HP - agar tabel bisa digeser ke samping di layar kecil */
 .table-scroll {
   max-width: 100%;
   overflow-x: auto;
 }
 
+/* produk 5 - fokus scroll tabel - garis biru saat tabel difokuskan pakai keyboard */
 .table-scroll:focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 3px;
 }
 
+/* produk 5 - lebar minimal tabel - cegah kolom saling dempet di HP */
 .table-scroll table {
   min-width: 40rem;
 }
 
+/* galeri 1, galeri 2 - responsif tablet - layar >= 672px: foto galeri jadi 2 kolom */
 @media (min-width: 42rem) {
-  .nav ul {
-    flex-direction: row;
-  }
   .gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+/* nav, beranda 1, beranda 2 - responsif tablet/laptop - layar >= 768px: menu horizontal, hero & produk 2 kolom */
 @media (min-width: 48rem) {
-  .hero {
-    grid-template-columns: 1.2fr 0.8fr;
-  }
-  .product-grid,
-  .product-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 60rem) {
-  .nav {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .product-grid,
-  .product-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-fieldset label {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  padding-block: var(--space-1);
-  cursor: pointer;
-}
-
-input[type="radio"],
-input[type="checkbox"] {
-  width: 1.5rem;
-  height: 1.5rem;
-  margin: 0;
-  accent-color: var(--color-primary);
-}
-
-.js-product-card {
-  padding: var(--space-4);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-surface);
-}
-
-.stock-badge {
-  display: inline-flex;
-  margin-block-start: var(--space-2);
-  padding: 0.25rem 0.6rem;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  background: #dcfce7;
-  color: #166534;
-}
-
-.stock-badge.warning {
-  background: #fef3c7;
-  color: #92400e;
-}
-
-.stock-badge.empty {
-  background: #fee2e2;
-  color: #991b1b;
-}
-
-.product-badge.success {
-  background: #dcfce7;
-  color: #166534;
-}
-
-.product-badge.warning {
-  background: #fef3c7;
-  color: #92400e;
-}
-
-.product-badge.empty {
-  background: #fee2e2;
-  color: #991b1b;
-}
-
-.nav {
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.menu-toggle {
-  display: none;
-}
-
-.hamburger {
-  display: block;
-  font-size: 1.8rem;
-  cursor: pointer;
-  color: var(--color-text);
-  user-select: none;
-  line-height: 1;
-  margin-top: -5px;
-}
-
-.nav ul {
-  display: none;
-  width: 100%;
-  flex-direction: column;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.menu-toggle:checked ~ ul {
-  display: flex;
-}
-
-@media (min-width: 60rem) {
+  .menu-toggle,
   .hamburger {
     display: none;
   }
@@ -732,14 +791,115 @@ input[type="checkbox"] {
     width: auto;
     margin-top: 0;
   }
+
+  .hero {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+
+  .product-grid,
+  .product-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
+/* beranda 2 - responsif desktop - layar >= 960px: kartu produk jadi 3 kolom sejajar */
+@media (min-width: 60rem) {
+  .product-grid,
+  .product-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* kontak 1 - label radio/checkbox - sejajarkan kotak centang dengan teksnya */
+fieldset label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: var(--space-1);
+  cursor: pointer;
+}
+
+/* kontak 1 - ukuran & warna centang - perbesar radio/checkbox dan beri warna hijau */
+input[type="radio"],
+input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--color-primary);
+}
+
+/* produk 2 - kartu dinamis JS - latar gelap tanpa padding luar agar gambar menempel tepi */
+.js-product-card {
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+/* produk 2 - gambar kartu dinamis - melengkung hanya di sudut atas kiri & kanan */
+.catalog-card-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: calc(var(--radius-md) - 1px) calc(var(--radius-md) - 1px) 0 0;
+}
+
+/* produk 2 - badge stok aman - warna hijau saat stok > 5 */
+.stock-badge {
+  display: inline-flex;
+  margin-block-start: var(--space-1);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* produk 2 - badge stok menipis - warna kuning saat stok 1-5 */
+.stock-badge.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* produk 2 - badge stok habis - warna merah saat stok 0 */
+.stock-badge.empty {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* produk 2 - badge kategori aman - warna hijau (stok > 5) */
+.product-badge.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* produk 2 - badge kategori menipis - warna kuning (stok 1-5) */
+.product-badge.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* produk 2 - badge kategori habis - warna merah (stok 0) */
+.product-badge.empty {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* produk 2 - badge unggulan - warna kuning khusus produk featured: true */
+.product-badge.featured-badge {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+/* produk 2 - daftar menu unggulan - teks kuning di atas tombol filter */
 #produk-unggulan {
   font-weight: 700;
   color: var(--color-accent);
   margin-top: var(--space-1);
 }
 
+/* produk 2 - baris tombol filter - susun tombol kategori mendatar */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -747,6 +907,7 @@ input[type="checkbox"] {
   margin-block: 1rem 1.5rem;
 }
 
+/* produk 2 - tombol filter default - tampilan tombol kategori sebelum dipilih */
 .filter-button {
   border: 1px solid var(--color-border);
   border-radius: 999px;
@@ -757,6 +918,7 @@ input[type="checkbox"] {
   cursor: pointer;
 }
 
+/* produk 2 - hover tombol filter - garis tepi hijau menyala saat mouse diarahkan/fokus */
 .filter-button:hover,
 .filter-button:focus-visible {
   border-color: var(--color-primary);
@@ -764,12 +926,14 @@ input[type="checkbox"] {
   outline-offset: 2px;
 }
 
+/* produk 2 - tombol filter aktif - berubah latar hijau penuh saat diklik (.is-active dari JS) */
 .filter-button.is-active {
   background: var(--color-primary);
   border-color: var(--color-primary);
   color: var(--color-text);
 }
 
+/* produk 2 - pesan kosong - kotak putus-putus saat kategori tidak punya produk (misal Kopi) */
 .empty-state {
   grid-column: 1 / -1;
   border: 1px dashed var(--color-muted);
@@ -780,10 +944,12 @@ input[type="checkbox"] {
   text-align: center;
 }
 
+/* kontak 1, kontak 3 - kotak form - sudut melengkung */
 .contact-form {
   border-radius: var(--radius-md);
 }
 
+/* kontak 1, kontak 2 - teks petunjuk - keterangan abu-abu kecil di bawah input */
 .field-hint {
   display: block;
   margin-top: 0.25rem;
@@ -791,6 +957,7 @@ input[type="checkbox"] {
   font-size: 0.875rem;
 }
 
+/* kontak 1, kontak 3 - teks error - warna merah untuk pesan kesalahan validasi */
 .field-error,
 .form-feedback {
   margin: 0.35rem 0 0;
@@ -799,14 +966,17 @@ input[type="checkbox"] {
   font-weight: 700;
 }
 
+/* kontak 1 - tinggi ruang error - cegah layout lompat saat teks error muncul */
 .field-error {
   min-height: 1.4rem;
 }
 
+/* kontak 3 - status newsletter sukses - berubah hijau saat langganan berhasil */
 .newsletter-status.success {
   color: #4ade80;
 }
 
+/* kontak 1 - kotak notifikasi form - banner merah di atas form saat ada error */
 .form-feedback {
   margin-bottom: var(--space-3);
   padding: var(--space-2) var(--space-3);
@@ -815,21 +985,25 @@ input[type="checkbox"] {
   border: 1px solid #f87171;
 }
 
+/* kontak 1 - sembunyi notifikasi - sembunyikan saat pesan masih kosong (:empty) */
 .form-feedback:empty {
   display: none;
 }
 
+/* kontak 1 - notifikasi sukses - berubah hijau saat form valid / preferensi disimpan */
 .form-feedback.success {
   color: #4ade80;
   background: rgb(74 222 128 / 12%);
   border-color: #4ade80;
 }
 
+/* kontak 1, kontak 3 - input tidak valid - border & bayangan merah saat JS set aria-invalid="true" */
 [aria-invalid="true"] {
   border-color: #f87171 !important;
   box-shadow: 0 0 0 3px rgb(248 113 113 / 25%);
 }
 
+/* kontak 1 - checkbox persetujuan - sejajarkan kotak centang dan teks persetujuan */
 .field-checkbox label {
   display: flex;
   align-items: center;
@@ -838,6 +1012,7 @@ input[type="checkbox"] {
   cursor: pointer;
 }
 
+/* kontak 1, kontak 3 - baris tombol form - sejajarkan tombol submit, simpan, dan hapus */
 .form-actions {
   display: flex;
   flex-wrap: wrap;
@@ -845,23 +1020,28 @@ input[type="checkbox"] {
   margin-top: var(--space-3);
 }
 
+/* kontak 1, kontak 3 - tombol sekunder - tombol "Simpan Preferensi" / "Hapus Langganan" */
 .button-secondary {
   background: var(--color-surface);
   border: 1px solid var(--color-primary);
 }
 
+/* kontak 1, kontak 3 - hover tombol sekunder - latar jadi hijau tua saat mouse diarahkan */
 .button-secondary:hover {
   background: var(--color-primary-strong);
 }
 
+/* kontak 1 - tombol hapus - tombol merah "Hapus Preferensi" */
 .button-danger {
   background: #991b1b;
 }
 
+/* kontak 1 - hover tombol hapus - warna merah lebih terang saat mouse diarahkan */
 .button-danger:hover {
   background: #b91c1c;
 }
 
+/* produk 2 - kotak status fetch - tampilan awal status pemuatan data JSON */
 .catalog-status {
   display: inline-block;
   padding: 0.35rem 0.85rem;
@@ -874,30 +1054,35 @@ input[type="checkbox"] {
   color: var(--color-muted);
 }
 
+/* produk 2 - status loading - warna kuning saat sedang mengambil data JSON */
 .catalog-status.loading {
   color: #fde047;
   background: rgb(250 204 21 / 12%);
   border-color: #facc15;
 }
 
+/* produk 2 - status sukses - warna hijau saat data JSON berhasil dimuat */
 .catalog-status.success {
   color: #4ade80;
   background: rgb(74 222 128 / 12%);
   border-color: #4ade80;
 }
 
+/* produk 2 - status error - warna merah saat gagal memuat data JSON */
 .catalog-status.error {
   color: #f87171;
   background: rgb(248 113 113 / 12%);
   border-color: #f87171;
 }
 
+/* produk 2 - teks ringkasan - jumlah produk tampil warna abu redup */
 #produk-ringkasan {
   font-size: 0.95rem;
   color: var(--color-muted);
   margin-block: 0.25rem;
 }
 
+/* produk 2 - bootstrap tombol utama - timpa warna biru Bootstrap jadi hijau Teh Saha */
 .btn-primary {
   --bs-btn-bg: var(--color-primary);
   --bs-btn-border-color: var(--color-primary);
@@ -909,6 +1094,7 @@ input[type="checkbox"] {
   font-weight: 700;
 }
 
+/* produk 2 - bootstrap kartu - sesuaikan warna .card Bootstrap dengan tema hijau gelap */
 .card.product-card {
   background: var(--color-surface-muted);
   border: 1px solid var(--color-primary);
@@ -916,12 +1102,15 @@ input[type="checkbox"] {
   color: var(--color-text);
 }
 
+/* produk 2 - bootstrap kartu dinamis - latar abu gelap tanpa padding luar */
 .card.js-product-card {
+  padding: 0;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
 }
 
+/* produk 2 - bootstrap badge - bentuk pil dan ukuran font label kategori/unggulan */
 .badge.product-badge {
   padding: 0.35rem 0.75rem;
   font-size: 0.8rem;
@@ -929,6 +1118,7 @@ input[type="checkbox"] {
   border-radius: 999px;
 }
 
+/* produk 4 - bootstrap accordion FAQ - ubah warna FAQ buka-tutup jadi tema gelap & hijau saat aktif */
 .accordion {
   --bs-accordion-bg: var(--color-surface-soft);
   --bs-accordion-color: var(--color-text);
@@ -940,6 +1130,7 @@ input[type="checkbox"] {
   --bs-accordion-btn-focus-box-shadow: 0 0 0 3px var(--color-focus);
 }
 
+/* produk 4 - kotak FAQ - latar hitam abu dengan garis hijau di kiri */
 section[aria-labelledby="faq-title"] {
   background: #1a1a1a;
   padding: 24px;
@@ -947,6 +1138,7 @@ section[aria-labelledby="faq-title"] {
   border-radius: 12px;
 }
 
+/* produk 2, produk 4 - fokus keyboard bootstrap - pastikan garis fokus biru muncul di link, tombol, & FAQ */
 a:focus-visible,
 button:focus-visible,
 .btn:focus-visible,

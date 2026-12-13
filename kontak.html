@@ -3,6 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Form simulasi kontak, pemesanan paket, dan info promo UMKM Teh Saha dengan validasi aksesibel dan penyimpanan preferensi lokal."
+    />
     <title>Kontak Teh Saha - Website UMKM</title>
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/form.js" defer></script>
@@ -14,8 +18,13 @@
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Teh Saha</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-        <label for="menu-toggle" class="hamburger">☰</label>
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka atau tutup menu navigasi"
+        />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
         <ul>
           <li><a href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
@@ -28,8 +37,13 @@
 
     <main id="konten" class="page">
       <section aria-labelledby="kontak-title">
-        <h1 id="kontak-title">Kontak Teh Saha</h1>
-        <p>Silakan kirim pertanyaan tentang produk, pesanan, atau kerja sama.</p>
+        <h1 id="kontak-title">Kontak &amp; Simulasi Pesanan Teh Saha</h1>
+        <p>
+          Silakan isi form di bawah untuk simulasi pertanyaan produk, pesanan
+          paket, atau kerja sama. <strong>Catatan:</strong> form ini memakai data
+          dummy dan hanya menampilkan preview di browser (tidak mengirim data ke
+          server).
+        </p>
 
         <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
 
@@ -141,13 +155,14 @@
       </section>
 
       <section aria-labelledby="preview-title">
-        <h2 id="preview-title">Preview Data</h2>
+        <h2 id="preview-title">Preview Data (Simulasi Lokal)</h2>
+        <p class="field-hint">Panel ini hanya menampilkan ringkasan input di browser Anda dan bukan pengiriman data ke server.</p>
         <pre id="preview-form" aria-live="polite">Data form akan muncul setelah tombol dikirim dengan data valid.</pre>
       </section>
 
       <section aria-labelledby="newsletter-title">
         <h2 id="newsletter-title">Info Promo Teh Saha</h2>
-        <p>Dapatkan kabar varian teh terbaru dan promo mahasiswa langsung ke email Anda.</p>
+        <p>Aktifkan simulasi langganan kabar varian teh terbaru dan promo mahasiswa (preferensi disimpan secara lokal di browser, tidak mengirim email sungguhan).</p>
         <form id="form-newsletter" class="contact-form" novalidate>
           <div class="field">
             <label for="newsletter-email">Email Langganan</label>
@@ -171,7 +186,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy.</p>
+      <p>&copy; 2026 Teh Saha. Data pada halaman ini bersifat dummy untuk simulasi frontend.</p>
     </footer>
   </body>
 </html>
